@@ -1,0 +1,15 @@
+{
+  "name": "node-data-processing-cli",
+  "version": "1.0.0",
+  "description": "Interactive Data Processing CLI using Node.js Streams and Worker Threads",
+  "type": "module",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "generate:logs": "node scripts/generate-logs.js --output workspace/logs.txt --lines 500000"
+  },
+  "engines": {
+    "node": ">=24.10.0 <25"
+  },
+  "license": "ISC"
+}
